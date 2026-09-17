@@ -1,13 +1,13 @@
 # Привет! Я Сергей Михеев[MikheevArt] 👋
-### Backend / Fullstack PHP Developer (Laravel • WordPress • UIkit 3)
+### Backend / Fullstack PHP Developer (Laravel • ProcessWire CMS • UIkit 3)
 
-Я специализируюсь на создании высокопроизводительных, безопасных и легко масштабируемых корпоративных сайтов, веб-порталов и CMS-решений. Мой ключевой подход — разработка чистого бэкенда на **Laravel** в связке с гибким управлением контентом через **WordPress**, упакованная в быструю, адаптивную фронтенд-верстку на фреймворке **UIkit 3**.
+Я специализируюсь на создании высокопроизводительных, безопасных и легко масштабируемых корпоративных сайтов, веб-порталов и CMS-решений. Мой ключевой подход — разработка чистого бэкенда на **Laravel** в связке с гибким управлением контентом через **ProcessWire CMS**, упакованная в быструю, адаптивную фронтенд-верстку на фреймворке **UIkit 3**.
 
 ---
 
 ### 🛠 Мой стек технологий
 
-- **Backend:** PHP, Laravel, Laravel Livewire, WordPress
+- **Backend:** PHP, Laravel, Laravel Livewire, ProcessWire CMS
 - **Frontend & UI:** UIkit 3 (SASS/LESS кастомизация), HTML5, CSS3, JavaScript (Vanilla, ES6)
 - **Базы данных & Инструменты:** PostgreSQL, SQLite, Git, Docker, Gunicorn/Nginx
 
