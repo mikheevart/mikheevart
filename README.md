@@ -17,8 +17,8 @@
 
 | Направление | Инструменты и технологии |
 | :--- | :--- |
-| **Core & Logic** | HTML5, CSS3/SCSS, JavaScript (ES6+), TypeScript, React, Next.js |
-| **Motion & 3D** | GSAP (GreenSock), Framer Motion, Three.js, React Three Fiber (R3F), GLSL |
+| **Core & Logic** | HTML5, CSS3/SCSS, JavaScript (ES6+), TypeScript, Django, Wagtail CMS |
+| **Motion & 3D** | GSAP (GreenSock), Framer Motion, Three.js, GLSL |
 | **Инструменты** | Figma, Vite, Webpack, Git, Blender (базовое 3D-моделирование) |
 
 ---
