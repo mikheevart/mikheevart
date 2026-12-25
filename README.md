@@ -1,15 +1,15 @@
-# Привет! Я [Михеев Сергей] 👋
-### Creative Frontend Developer | Interactive Web Artisan
+# Привет! Я Михеев Сергей 👋
+### Creative Developer | 3D & Interactive Web (Python • Vue • Blender)
 
-Я превращаю статичные дизайн-макеты в живые, интерактивные и запоминающиеся цифровые пространства. Специализируюсь на стыке кода и искусства, создавая плавные анимации, микро-взаимодействия и WebGL/3D опыт для веба.
+Создаю интерактивные веб-приложения, генеративную графику и инструменты на стыке кода и дизайна. Объединяю **Vue** для реактивных интерфейсов, **Blender** для 3D-моделирования и рендера, а **Python** — для бэкенда, парсинга данных и автоматизации пайплайнов.
 
 ---
 
 ### 🚀 Чем я занимаюсь:
-- 🎨 **Creative Coding & WebGL:** Экспериментирую с трехмерной графикой (Three.js) и шейдерами.
-- ✨ **Advanced Animations:** Оживляю интерфейсы с помощью GSAP и Framer Motion.
-- 🛠️ **Modern Frontend:** Строю быстрые и отзывчивые интерфейсы на React / Next.js.
-- 📐 **UI/UX Attention to Details:** Переношу дизайн из Figma пиксель-в-пиксель, сохраняя фокус на удобстве пользователя.
+- 🌐 **Interactive Web & Creative Coding:** Создаю отзывчивые интерфейсы, физические симуляции и процедурный звук в браузере.
+- 🐍 **Python Backend & Data Tools:** Разрабатываю веб-приложения, интерактивные дашборды, парсеры и скрипты автоматизации.
+- 🧊 **3D & Blender:** Моделирую ассеты, настраиваю материалы и освещение, готовлю оптимизированные сцены (glTF/GLB) для веба.
+- 📐 **UI/UX Attention to Details:** Проектирую чистый и понятный пользовательский опыт с вниманием к деталям и микро-взаимодействиям.
 
 ---
 
@@ -17,23 +17,24 @@
 
 | Направление | Инструменты и технологии |
 | :--- | :--- |
-| **Core & Logic** | HTML5, CSS3/SCSS, JavaScript (ES6+), TypeScript, Django, Wagtail CMS |
-| **Motion & 3D** | GSAP (GreenSock), Framer Motion, Three.js, GLSL |
-| **Инструменты** | Figma, Vite, Webpack, Git, Blender (базовое 3D-моделирование) |
+| **Frontend & Creative** | Vue 3 (Composition API), Vite, JavaScript (ES6+), Web Audio API, HTML5, CSS3/SCSS, UIkit 3 |
+| **Backend & Python** | Python 3, Django, Streamlit, FastAPI, BeautifulSoup4 / Requests, Pandas |
+| **3D & Графика** | Blender (3D-моделирование, UV, glTF/GLB), Figma |
+| **Инструменты** | Git, Linux, SQLite |
 
 ---
 
-### 🎨 Мои лучшие проекты / Лаборатория:
+### 🎨 Мои проекты / Лаборатория:
 
-*   **[Название Проекта 1](ссылка)** — Интерактивный 3D-лендинг. (Технологии: React, R3F, GSAP).
-*   **[Название Проекта 2](ссылка)** — Промо-сайт с кинетической типографикой и кастомными шейдерами. (Технологии: Vanilla JS, WebGL).
-*   **[Название Проекта 3](ссылка)** — Концепт UI-кита с упором на микро-взаимодействия. (Технологии: Next.js, Tailwind, Framer Motion).
+* **[Audio-Neon Physics Game](https://github.com/mikheevart/vue-audio-neon-game)** — Интерактивный эмбиент-инструмент и генеративный арт-объект с взрывной физикой, неоновым трейлом и процедурным синтезом звука в пентатонике Ля-минор. *(Стек: Vue 3, Vite, Web Audio API)*.
+* **[QuizLand](https://github.com/mikheevart/QuizLand)** — Веб-приложение для прохождения викторин и тестов с бесшовным AJAX-потоком без перезагрузки страниц и кастомной админ-панелью. *(Стек: Python, Django, Fetch API, UIkit 3)*.
+* **[RuStream-Parser-App](https://github.com/mikheevart/RuStream-Parser-App)** — Приложение с графическим веб-интерфейсом для парсинга, анализа и экспорта метаданных контента с платформы Rutube. *(Стек: Python, Streamlit, Pandas)*.
 
 ---
 
 ### 📫 Как меня найти:
-- 🌐 Мое портфолио: [ссылка на сайт]
-- 💼 LinkedIn: [ссылка]
-- ✈️ Telegram: [@mikheevarts]
-- ✉️ Email: [mikheevartist@gmail.com]
+- 🐙 GitHub: [@mikheevart](https://github.com/mikheevart)
+- ✈️ Telegram: [@mikheevarts](https://t.me)
+- ✉️ Email: [mikheevartist@gmail.com](mailto:mikheevartist@gmail.com)
+
 
