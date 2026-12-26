@@ -1,0 +1,41 @@
+<svg width="850" height="220" viewBox="0 0 850 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="850" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1a1b26"/>
+      <stop offset="50%" stop-color="#1f2335"/>
+      <stop offset="100%" stop-color="#24283b"/>
+    </linearGradient>
+    <linearGradient id="neon" x1="0" y1="0" x2="850" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7aa2f7"/>
+      <stop offset="50%" stop-color="#bb9af7"/>
+      <stop offset="100%" stop-color="#7dcfff"/>
+    </linearGradient>
+  </defs>
+  <rect width="850" height="220" rx="14" fill="url(#bg)"/>
+  <rect x="1" y="1" width="848" height="218" rx="13" stroke="url(#neon)" stroke-opacity="0.6" stroke-width="2"/>
+  <circle cx="28" cy="24" r="5.5" fill="#f7768e"/>
+  <circle cx="46" cy="24" r="5.5" fill="#e0af68"/>
+  <circle cx="64" cy="24" r="5.5" fill="#9ece6a"/>
+  <text x="86" y="28" fill="#565f89" font-family="monospace" font-size="12">zsh — mikheevart@tokyo-night:~</text>
+  <line x1="16" y1="42" x2="834" y2="42" stroke="#292e42" stroke-width="1"/>
+  <text x="32" y="76" fill="#9ece6a" font-family="monospace" font-size="14">➜ ~</text>
+  <text x="68" y="76" fill="#a9b1d6" font-family="monospace" font-size="14">cat profile.json</text>
+  <text x="32" y="118" fill="url(#neon)" font-family="sans-serif" font-size="32" font-weight="bold">MIKHEEVART</text>
+  <text x="32" y="146" fill="#c0caf5" font-family="monospace" font-size="15">Web Developer (WordPress / UIkit 3) &amp; Python 3D Simulation</text>
+  <g transform="translate(32, 168)">
+    <rect width="68" height="24" rx="6" fill="#292e42" stroke="#7aa2f7" stroke-opacity="0.6"/>
+    <text x="34" y="16" text-anchor="middle" fill="#7aa2f7" font-family="monospace" font-size="12">PHP 8</text>
+    <rect x="78" width="94" height="24" rx="6" fill="#292e42" stroke="#bb9af7" stroke-opacity="0.6"/>
+    <text x="125" y="16" text-anchor="middle" fill="#bb9af7" font-family="monospace" font-size="12">WordPress</text>
+    <rect x="182" width="80" height="24" rx="6" fill="#292e42" stroke="#7dcfff" stroke-opacity="0.6"/>
+    <text x="222" y="16" text-anchor="middle" fill="#7dcfff" font-family="monospace" font-size="12">UIkit 3</text>
+    <rect x="272" width="76" height="24" rx="6" fill="#292e42" stroke="#9ece6a" stroke-opacity="0.6"/>
+    <text x="310" y="16" text-anchor="middle" fill="#9ece6a" font-family="monospace" font-size="12">Python</text>
+    <rect x="358" width="88" height="24" rx="6" fill="#292e42" stroke="#e0af68" stroke-opacity="0.6"/>
+    <text x="402" y="16" text-anchor="middle" fill="#e0af68" font-family="monospace" font-size="12">Three.js</text>
+    <rect x="456" width="68" height="24" rx="6" fill="#292e42" stroke="#f7768e" stroke-opacity="0.6"/>
+    <text x="490" y="16" text-anchor="middle" fill="#f7768e" font-family="monospace" font-size="12">ESP32</text>
+    <rect x="534" width="68" height="24" rx="6" fill="#292e42" stroke="#a9b1d6" stroke-opacity="0.6"/>
+    <text x="568" y="16" text-anchor="middle" fill="#a9b1d6" font-family="monospace" font-size="12">Linux</text>
+  </g>
+</svg>
