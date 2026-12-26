@@ -1,6 +1,7 @@
 <div align="center">
   <img src="./banner.svg" alt="Tokyo Night Profile Banner" width="100%" />
 </div>
+
 # Привет! Я Михеев Сергей 👋
 ### Creative Developer | 3D & Interactive Web (Python • Vue • Blender)
 
