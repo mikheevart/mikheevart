@@ -1,9 +1,8 @@
 <div align="center">
   <img src="./banner.svg" alt="Tokyo Night Profile Banner" width="100%" />
+  <h1>Привет! Я Михеев Сергей 👋</h1>
+  <h3>Creative Developer | 3D & Interactive Web (Python • Vue • Blender)</h3>
 </div>
-
-# Привет! Я Михеев Сергей 👋
-### Creative Developer | 3D & Interactive Web (Python • Vue • Blender)
 
 Создаю интерактивные веб-приложения, генеративную графику и инструменты на стыке кода и дизайна. Объединяю **Vue** для реактивных интерфейсов, **Blender** для 3D-моделирования и рендера, а **Python** — для бэкенда, парсинга данных и автоматизации пайплайнов.
 
