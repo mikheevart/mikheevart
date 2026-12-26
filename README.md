@@ -20,7 +20,7 @@
 | **Frontend & Creative** | Vue 3 (Composition API), Vite, JavaScript (ES6+), Web Audio API, HTML5, CSS3/SCSS, UIkit 3 |
 | **Backend & Python** | Python 3, Django, Streamlit, FastAPI, BeautifulSoup4 / Requests, Pandas |
 | **3D & Графика** | Blender (3D-моделирование, UV, glTF/GLB), Figma |
-| **Инструменты** | Git, Linux, SQLite |
+| **Инструменты** | Git, Linux, SQLite, PostgreSQL |
 
 ---
 
